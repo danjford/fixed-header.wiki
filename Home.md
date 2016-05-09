@@ -1,4 +1,8 @@
-# Current usage instructions
+## Demo
+
+http://danjford.github.io/fixed-header/
+
+## Current usage instructions
 
 The current intended usage of this plugin is for a header that is at the top of the page.
 
