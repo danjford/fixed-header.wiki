@@ -28,34 +28,34 @@ CSS
 
 ### Available options
 
-### element - `String`
+#### element - `String`
 The class or ID of the unique element you want to attach the event to.
 
 ### Planned options
 
-### type - `String`
+#### type - `String`
 The type of header that you want, no values for this yet but it may contain:
 - Sticky
 - SlideReveal
 - FixedTop
 
-### offsetTop - `Integer`
+#### offsetTop - `Integer`
 How many pixels from the top you would like the header offset by.
 
-### useStyles - `Boolean`
+#### useStyles - `Boolean`
 Some default styling will be attached to the specified element unless this is disabled.
 
-### fixedClass - `String`
+#### fixedClass - `String`
 The class you want to add to the element when it is in an active state this is __null__ by default.
 
-### stickToElement - `String`
+#### stickToElement - `String`
 The ID or classname of the element that you would like the element to stick to, the default is __null__
 
-### dynamicPadding - `Boolean`
+#### dynamicPadding - `Boolean`
 With a default value of __false__ this attribute decides whether or not the library should insert some padding where it originally was to make sure the page doesn't 'jump' when it is made active. This would depend on how you have styled your header i.e. if it is always in a fixed position, this is not necessary.
 
-### maxElement - `String`
+#### maxElement - `String`
 A class or ID of an element which will act as a boundary i.e. the 'sticky' element should not pass the specified maxElement.
 
-### onTouchElement - `String`
+#### onTouchElement - `String`
 A class or ID of an element which will fire an event every time it is touched by the fixed header. Could be used to e.g. change the colour of the header when it meets some boundary.
