@@ -17,7 +17,7 @@ To give the appearance of the header being part of the page's layout, the contai
 
 JavaScript
 ```
-new FixedHeader({ element: '.fixed-header' });
+var fixedHeader = new FixedHeader({ element: '.fixed-header' });
 ```
 
 CSS
@@ -49,11 +49,27 @@ The maximum width you want the current instance of FixedHeader to work on.
 #### onMaxWidth - `Function`
 What you want to happen when the window's width is greater than the maximum width.
 
+__Example__
+
+```
+fixedHeader.onMaxWidth(function( event ) {
+  console.log("Above max width!");
+});
+```
+
 #### minWidth - `Integer`
 The minimum width you want the current instance of FixedHeader to work on.
 
-#### onMinimumWidth - `Function`
+#### onMinWidth - `Function`
 What you want to happen when the window's width is less than the minimum width.
+
+__Example__
+
+```
+fixedHeader.onMinWidth(function( event ) {
+  console.log("Below min width!");
+});
+```
 
 ### Planned options
 
