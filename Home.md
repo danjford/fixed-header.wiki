@@ -11,7 +11,7 @@ http://danjford.github.io/fixed-header/
 
 The current intended usage of this plugin is for a header that is at the top of the page.
 
-The current way that this plugin works is by taking an already absolutly positioned header and toggling a fixed class when necessary.
+The current way that this plugin works is by taking an already absolutely positioned header and toggling a fixed class when necessary.
 
 To give the appearance of the header being part of the page's layout, the container of the main content would need to have a padding top which is equal or more than the height of the header. For example, if the header has total height of `80px` then the padding top of the main container would need to be greater or equal to `80px`.
 
@@ -40,6 +40,21 @@ CSS
 #### element - `String`
 The class or ID of the unique element you want to attach the event to.
 
+#### fixedClass - `String`
+The class you want to add to the element when it is in an active state, the __default__ for this is __fixed__.
+
+#### maxWidth - `Integer`
+The maximum width you want the current instance of FixedHeader to work on.
+
+#### onMaxWidth - `Function`
+What you want to happen when the window's width is greater than the maximum width.
+
+#### minWidth - `Integer`
+The minimum width you want the current instance of FixedHeader to work on.
+
+#### onMinimumWidth - `Function`
+What you want to happen when the window's width is less than the minimum width.
+
 ### Planned options
 
 #### type - `String`
@@ -53,9 +68,6 @@ How many pixels from the top you would like the header offset by.
 
 #### useStyles - `Boolean`
 Some default styling will be attached to the specified element unless this is disabled.
-
-#### fixedClass - `String`
-The class you want to add to the element when it is in an active state this is __null__ by default.
 
 #### stickToElement - `String`
 The ID or classname of the element that you would like the element to stick to, the default is __null__
